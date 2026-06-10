@@ -1,128 +1,280 @@
-# LUXORA
+# LUXORA – Premium Modern E-Commerce Platform
 
-**Premium Shopping. Exceptional Experience.**
+![React](https://img.shields.io/badge/React-19-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.x-38BDF8)
+![Vite](https://img.shields.io/badge/Vite-Latest-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-A portfolio-grade ecommerce frontend built with React 19, TypeScript, and modern tooling. Live product data from [DummyJSON](https://dummyjson.com).
+A modern, premium, and fully responsive e-commerce platform built with React, TypeScript, and Tailwind CSS.
 
-![LUXORA](public/favicon.svg)
+LUXORA is designed as a portfolio-grade frontend application that demonstrates modern frontend architecture, scalable component design, state management, API integration, responsive UI/UX, and professional development practices.
+
+---
 
 ## Live Demo
 
-Deploy to Vercel:
+Coming Soon
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/luxora)
+---
+
+## Project Vision
+
+LUXORA aims to provide a premium online shopping experience inspired by leading platforms such as Apple, Nike, Shopify, Stripe, and Vercel.
+
+The project focuses on:
+
+* Modern UI/UX
+* Responsive Design
+* Reusable Components
+* Scalable Architecture
+* Type Safety with TypeScript
+* Performance Optimization
+* Real-World Frontend Development Practices
+
+---
 
 ## Features
 
-- **Product catalog** — browse, search, filter, sort, paginate
-- **Product details** — image gallery (Swiper), reviews, related products
-- **Shopping cart** — persistent cart with drawer, quantity controls, totals
-- **Wishlist** — save products, move to cart
-- **Checkout** — validated forms (React Hook Form + Zod), mock payment
-- **Dashboard** — order history, profile settings, theme toggle
-- **Dark / light mode** — system preference support, no flash
-- **Responsive** — mobile-first, polished on all screen sizes
-- **Animations** — Framer Motion page transitions, micro-interactions
+### Shopping Experience
+
+* Product browsing
+* Product search
+* Category filtering
+* Price filtering
+* Product sorting
+* Product details page
+* Related products
+
+### User Experience
+
+* Dark mode
+* Light mode
+* Responsive design
+* Smooth animations
+* Skeleton loaders
+* Toast notifications
+* Error handling
+
+### Cart & Wishlist
+
+* Add to cart
+* Remove from cart
+* Quantity management
+* Wishlist management
+* Local storage persistence
+
+### Checkout Flow
+
+* Shipping information form
+* Billing details form
+* Order summary
+* Frontend-only payment simulation
+
+### Dashboard
+
+* User profile
+* Order history
+* Wishlist management
+* Account settings
+
+---
 
 ## Tech Stack
 
-| Category | Technology |
-|----------|------------|
-| Framework | React 19, TypeScript, Vite |
-| Styling | Tailwind CSS v4 |
-| Routing | React Router v7 |
-| Server state | TanStack Query |
-| Client state | Zustand + localStorage |
-| Forms | React Hook Form + Zod |
-| HTTP | Axios |
-| Animation | Framer Motion |
-| Carousel | Swiper.js |
-| Icons | Lucide React |
-| API | DummyJSON |
-| Deploy | Vercel |
+### Frontend
 
-## Getting Started
+* React 19
+* TypeScript
+* Vite
+* Tailwind CSS
+* React Router
+
+### State Management
+
+* Zustand
+
+### Data Fetching
+
+* TanStack Query
+* Axios
+
+### Forms & Validation
+
+* React Hook Form
+* Zod
+
+### Animations
+
+* Framer Motion
+
+### UI Enhancements
+
+* Lucide React
+* Swiper.js
+
+### Deployment
+
+* GitHub
+* Vercel
+
+---
+
+## Architecture
+
+```text
+src/
+│
+├── app/
+├── assets/
+├── components/
+│   ├── ui/
+│   ├── layout/
+│   ├── product/
+│   ├── cart/
+│   ├── forms/
+│
+├── features/
+├── hooks/
+├── pages/
+├── routes/
+├── services/
+├── store/
+├── types/
+├── utils/
+├── constants/
+└── lib/
+```
+
+### Key Principles
+
+* Component-driven architecture
+* Reusable UI system
+* Separation of concerns
+* Type-safe development
+* Scalable folder structure
+* Maintainable codebase
+
+---
+
+## API Source
+
+This project uses public APIs for product data:
+
+* DummyJSON API
+* FakeStore API
+
+No backend is used in this version.
+
+---
+
+## Learning Objectives
+
+This project was built to strengthen:
+
+* React fundamentals
+* TypeScript skills
+* State management
+* API integration
+* Component architecture
+* Frontend system design
+* Responsive UI development
+* Modern development workflows
+
+---
+
+## Performance Considerations
+
+* Code splitting
+* Lazy loading
+* Route-based optimization
+* Efficient state updates
+* Query caching
+* Optimized asset loading
+
+---
+
+## Future Improvements
+
+### Backend Integration
+
+* Node.js
+* Express.js
+* PostgreSQL
+* Authentication
+* Payment processing
+
+### Advanced Features
+
+* Product reviews
+* Order tracking
+* Admin dashboard
+* Inventory management
+* Real payment gateway integration
+* AI-powered recommendations
+
+---
+
+## Installation
+
+Clone the repository:
 
 ```bash
-# Clone and install
-git clone https://github.com/YOUR_USERNAME/luxora.git
-cd luxora
+git clone https://github.com/yourusername/luxora-ecommerce.git
+```
+
+Navigate to the project:
+
+```bash
+cd luxora-ecommerce
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
 
-# Environment
-cp .env.example .env
+Start development server:
 
-# Development
+```bash
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173).
-
-## Scripts
-
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start dev server |
-| `npm run build` | Production build |
-| `npm run preview` | Preview production build |
-| `npm run lint` | Run ESLint |
-
-## Environment Variables
+Build production version:
 
 ```bash
-VITE_API_BASE_URL=https://dummyjson.com
+npm run build
 ```
 
-## Project Structure
+Preview production build:
 
-```
-src/
-├── app/           # App shell, providers, router
-├── components/    # UI, layout, product, cart, checkout
-├── config/        # Env, query client
-├── features/      # Feature hooks, schemas
-├── hooks/         # Shared hooks
-├── lib/           # Utilities, constants
-├── pages/         # Route-level pages
-├── services/      # API client, mappers
-├── stores/        # Zustand stores
-├── styles/        # Global CSS, design tokens
-└── types/         # TypeScript types
+```bash
+npm run preview
 ```
 
-## Pages
+---
 
-| Route | Description |
-|-------|-------------|
-| `/` | Home — hero, trending products, categories |
-| `/shop` | Product catalog with filters |
-| `/product/:id` | Product detail page |
-| `/cart` | Shopping cart |
-| `/wishlist` | Saved products |
-| `/checkout` | Checkout flow |
-| `/checkout/success` | Order confirmation |
-| `/dashboard/orders` | Order history |
-| `/dashboard/profile` | Profile & theme |
-| `/about` | About page |
-| `/contact` | Contact form |
-| `/design-system` | UI component showcase |
+## Screenshots
 
-## Architecture Highlights
+Add screenshots after completing:
 
-- **Layered API** — `Page → Hook → TanStack Query → API → Mapper → Domain type`
-- **URL-driven shop filters** — shareable search/filter URLs
-- **Route guards** — checkout blocked when cart is empty
-- **Layout variants** — main layout vs minimal checkout layout
-- **Code splitting** — lazy-loaded routes
-- **Error boundary** — graceful crash recovery
+* Home Page
+* Shop Page
+* Product Details Page
+* Cart Page
+* Dashboard Page
 
-## Deployment (Vercel)
+---
 
-1. Push to GitHub
-2. Import project in Vercel
-3. Set `VITE_API_BASE_URL=https://dummyjson.com`
-4. Deploy — `vercel.json` handles SPA routing
+## Author
+
+Built by Firaol as part of a frontend engineering journey focused on mastering React, TypeScript, modern UI development, and scalable application architecture.
+
+---
 
 ## License
 
-MIT
+MIT License
+
+Feel free to fork, learn from, and improve the project.
